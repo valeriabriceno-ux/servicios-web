@@ -78,36 +78,35 @@
         </section>
 
         <!-- SECCIÓN 3: Formulario de Contacto -->
-        <section id="contacto">
-            <h2>Contáctanos Hoy Mismo</h2>
-            <p>Solicita tu presupuesto sin compromiso. Nos comunicaremos contigo en menos de 24 horas.</p>
-            
-            <form class="formulario-contacto">
-                <div class="grupo-campo">
-                    <label for="nombre">Nombre Completo</label>
-                    <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
-                </div>
+<section id="contacto">
+    <h2>Contáctanos Hoy Mismo</h2>
+    <p>Solicita tu presupuesto sin compromiso. Nos comunicaremos contigo en menos de 24 horas.</p>
+    
+    <!-- Tu formulario conectado a Formspree -->
+    <form class="formulario-contacto" action="https://formspree.io/f/xykrnaoe" method="POST">
+        <div class="grupo-campo">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+        </div>
 
-                <div class="grupo-campo">
-                    <label for="correo">Correo Electrónico</label>
-                    <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
-                </div>
+        <div class="grupo-campo">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" name="email" placeholder="ejemplo@correo.com" required>
+        </div>
 
-                <div class="grupo-campo">
-                    <label for="mensaje">Detalles de lo que necesitas</label>
-                    <textarea id="mensaje" rows="5" placeholder="Cuéntanos qué servicio necesitas y para qué fecha..." required></textarea>
-                </div>
+        <div class="grupo-campo">
+            <label for="mensaje">Detalles de lo que necesitas</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué servicio necesitas y para qué fecha..." required></textarea>
+        </div>
 
-                <button type="submit" class="btn-primario">Enviar Mensaje</button>
-            </form>
-        </section>
+        <button type="submit" class="btn-primario">Enviar Mensaje</button>
+    </form>
+</section>
 
     </main>
 
     <!-- PIE DE PÁGINA -->
     <footer>
-        <p>&copy; 2026 Servicios Profesionales RD. Todos los derechos reservados.</p>
+        <p>&copy; 2024 Servicios Múltiples RD. Valeria Briceño ></p>
+        <p>Teléfono: <a href="tel:+18293396899">+1 829-339-6899</a> | WhatsApp: <a href="https://wa.me/18293396899" target="_blank">Enviar Mensaje</a></p>
     </footer>
-
-</body>
-</html>

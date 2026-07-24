@@ -218,3 +218,14 @@ footer {
         flex: 1;
     }
 }
+/* FORZAR COLOR PARA LOS ENLACES DENTRO DEL PIE DE PÁGINA */
+footer p a {
+    color: #f4d35e !important; /* Nuestro dorado oficial brillante */
+    text-decoration: underline; /* Le pone una línea abajo para que sepa que es un link */
+    font-weight: 700;
+}
+
+/* Cambia a blanco cuando pasas el mouse por encima */
+footer p a:hover {
+    color: #ffffff !important;
+}
